@@ -48,3 +48,14 @@ db_config.py
 *.swp
 *.swo
 *~
+# Fichiers confidentiels et sauvegardes
+secrets.env
+.env
+*.sql
+app.log
+
+# Certificats privés et clés
+*.key
+*.pem
+
+!mysql-heatwave-ca.pem
