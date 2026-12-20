@@ -46,6 +46,7 @@ RUN python3 -m pip install --no-cache-dir -r requirements.txt
 
 # App files
 COPY app.py db_config.py convocation_mysql.py ./
+COPY mysql-heatwave-ca.pem ./
 COPY Convocation_modele.docx .
 COPY --from=frontend-builder /app/frontend/build ./frontend/build
 
