@@ -9,7 +9,7 @@ FROM node:20-alpine AS frontend-builder
 WORKDIR /app/frontend
 COPY frontend/package*.json ./
 # Use npm install instead of npm ci for better compatibility with Render
-RUN npm install --no-fund --no-audit
+RUN npm install --no-fund --no-audit && npm install --no-save eslint-plugin-jest@25.7.0
 COPY frontend/ ./
 ARG REACT_APP_API_URL=https://convocation-douanesci.onrender.com
 ENV REACT_APP_API_URL=${REACT_APP_API_URL}
